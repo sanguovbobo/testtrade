@@ -1,0 +1,7 @@
+{
+  "name": "Global Trade Intelligence Explorer",
+  "description": "An interactive dashboard for exploring international trade data (referencing UN Comtrade) with AI-powered market analysis and reports.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
